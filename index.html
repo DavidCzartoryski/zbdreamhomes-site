@@ -4,18 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ZB Dream Homes | Roofing in Chicopee, MA</title>
-  <meta name="description" content="ZB Dream Homes replaces and repairs roofs across New England from its base in Chicopee, Massachusetts, and also handles siding, kitchens, bathrooms and general remodeling. Call or text 413-512-0879.">
+  <meta name="description" content="ZB Dream Homes repairs and replaces roofs across New England from its base in Chicopee, Massachusetts, and also handles siding, kitchens, bathrooms and general remodeling. Call or text 413-512-0879.">
   <meta name="theme-color" content="#1c2832">
   <link rel="canonical" href="https://zbdreamhomes.com/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zbdreamhomes.com/">
   <meta property="og:title" content="ZB Dream Homes | Roofing in Chicopee, MA">
-  <meta property="og:description" content="Roof replacement and repair, plus siding and remodeling, across New England. Based in Chicopee, MA. Call or text 413-512-0879.">
+  <meta property="og:description" content="Roof repair and replacement, plus siding and remodeling, across New England. Based in Chicopee, MA. Call or text 413-512-0879.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Zilla+Slab:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/exterior-800.jpg" imagesrcset="assets/img/exterior-800.jpg 800w, assets/img/exterior-1200.jpg 1200w, assets/img/exterior.jpg 1600w" imagesizes="(min-width: 940px) 48vw, 100vw">
   <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,11 +36,11 @@
       </a>
       <nav class="site-nav" aria-label="Main">
         <a href="#roofing">Roofing</a>
-        <a href="#services">Siding &amp; remodeling</a>
-        <a href="#area">Service area</a>
+        <a href="#how">How it works</a>
         <a href="#estimate">Estimate</a>
+        <a href="#area">Service area</a>
       </nav>
-      <a class="header-phone" href="tel:+14135120879">
+      <a class="header-phone" href="tel:+14135120879" data-track="call_click" data-where="header">
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
         <span class="header-phone-text">
           <span class="header-phone-label">Call or text</span>
@@ -49,27 +51,28 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero on-dark" id="top">
       <div class="hero-text">
         <div class="hero-text-inner">
-          <p class="eyebrow eyebrow-light hero-anim" style="--i:0">Based in Chicopee, MA</p>
-          <h1 class="hero-anim" style="--i:1">Roof replacement and repair across <span class="h1-mark">New England.</span></h1>
-          <p class="hero-lede hero-anim" style="--i:2">Leaking ceiling, shingles in the yard after a windstorm, or a roof that's simply worn out. Call or text ZB Dream Homes, describe what you're seeing, and get a time to have it looked at. Siding and interior remodeling too.</p>
+          <p class="eyebrow hero-anim" style="--i:0">Based in Chicopee, MA</p>
+          <h1 class="hero-anim" style="--i:1">Roof repair and replacement across <span class="h1-mark">New England.</span></h1>
+          <p class="hero-lede hero-anim" style="--i:2">Leaking ceiling, shingles in the yard after a windstorm, or a roof that's simply worn out. Tell ZB Dream Homes what you're seeing and get a time to have it looked at. Siding and interior remodeling too.</p>
           <div class="hero-actions hero-anim" style="--i:3">
-            <a class="btn btn-primary" href="#estimate" data-project-link="Roofing">Get a roofing estimate</a>
-            <a class="btn btn-ghost-light" href="tel:+14135120879">Call (413) 512-0879</a>
+            <a class="btn btn-bright" href="#estimate" data-start-estimate data-where="hero">Start a roof estimate</a>
+            <a class="btn btn-outline-dark" href="tel:+14135120879" data-track="call_click" data-where="hero">Call (413) 512-0879</a>
           </div>
-          <p class="hero-text-note hero-anim" style="--i:4">Texting a photo of the roof works too. Send it to <a href="sms:+14135120879">413-512-0879</a> with your name and town.</p>
+          <a class="hero-text-link hero-anim" style="--i:4" href="sms:+14135120879" data-track="text_click" data-where="hero">Or text a photo of the roof to 413-512-0879</a>
+          <p class="hero-towns hero-anim" style="--i:5">Close to home in Chicopee, Springfield, Holyoke, Westfield, Ludlow and Northampton. Taking jobs across New England.</p>
         </div>
       </div>
       <div class="hero-photo">
         <figure class="hero-photo-frame">
-          <img src="assets/img/exterior.jpg" width="1600" height="900" alt="Two-story colonial house with a dark shingle roof and gray siding in late autumn" data-parallax="0.06">
+          <img src="assets/img/exterior-800.jpg" srcset="assets/img/exterior-800.jpg 800w, assets/img/exterior-1200.jpg 1200w, assets/img/exterior.jpg 1600w" sizes="(min-width: 940px) 48vw, 100vw" width="1600" height="900" fetchpriority="high" decoding="async" alt="Two-story colonial house with a dark shingle roof and gray siding in late autumn" data-parallax="0.06">
           <figcaption>Illustrative photo, not a ZB Dream Homes project</figcaption>
         </figure>
-        <div class="hero-card hero-anim" style="--i:5">
+        <div class="hero-card">
           <p class="hero-card-label">Call or text</p>
-          <a class="hero-card-phone" href="tel:+14135120879">(413) 512-0879</a>
+          <a class="hero-card-phone" href="tel:+14135120879" data-track="call_click" data-where="hero_card">(413) 512-0879</a>
           <p class="hero-card-meta">Based in Chicopee. Taking jobs across New England.</p>
         </div>
       </div>
@@ -96,52 +99,95 @@
 
         <div class="roof-options">
           <article class="roof-option" data-reveal style="--d:0">
+            <svg class="roof-option-icon" viewBox="0 0 64 40" aria-hidden="true"><path d="M4 36 L32 6 L60 36"/><path d="M28 20 h10 v8 h-10 z"/><path d="M44 10 v-6 h6 v12"/></svg>
+            <h3>Repairs</h3>
+            <p>A leak, shingles that blew off, flashing pulled away from a chimney or vent, or a section hit by a falling branch.</p>
+            <button class="service-link" type="button" data-start-estimate data-service="repair" data-where="roofing_repair">Ask about a repair</button>
+          </article>
+          <article class="roof-option" data-reveal style="--d:1">
             <svg class="roof-option-icon" viewBox="0 0 64 40" aria-hidden="true"><path d="M4 36 L32 6 L60 36"/><path d="M12 28 H52 M18 21 H46 M24 14 H40"/></svg>
             <h3>Full replacement</h3>
             <p>For a roof that's worn out across the whole surface, leaking in more than one place, or curling and shedding granules everywhere you look.</p>
-            <button class="service-link" type="button" data-project="Roofing" data-roof="Full replacement">Ask about a new roof</button>
-          </article>
-          <article class="roof-option" data-reveal style="--d:1">
-            <svg class="roof-option-icon" viewBox="0 0 64 40" aria-hidden="true"><path d="M4 36 L32 6 L60 36"/><path d="M28 20 h10 v8 h-10 z"/><path d="M44 10 v-6 h6 v12"/></svg>
-            <h3>Repairs</h3>
-            <p>A leak, shingles that blew off, flashing that's pulled away from a chimney or vent, or a section hit by a falling branch.</p>
-            <button class="service-link" type="button" data-project="Roofing" data-roof="Repair">Ask about a repair</button>
+            <button class="service-link" type="button" data-start-estimate data-service="replacement" data-where="roofing_replacement">Ask about a new roof</button>
           </article>
           <article class="roof-option roof-option-quiet" data-reveal style="--d:2">
             <svg class="roof-option-icon" viewBox="0 0 64 40" aria-hidden="true"><path d="M4 36 L32 6 L60 36"/><path d="M27 18 a5 5 0 1 1 6 5 v4"/><path d="M33 32 v1"/></svg>
             <h3>Not sure which?</h3>
-            <p>That's the first question to answer, and it usually takes a look at the roof. Start with a photo or a phone call.</p>
-            <a class="service-link" href="sms:+14135120879">Text a photo</a>
+            <p>That's the first question to answer, and it usually takes a look at the roof. Start with a photo, a call or a few quick questions.</p>
+            <button class="service-link" type="button" data-start-estimate data-service="notsure" data-where="roofing_notsure">Answer a few questions</button>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="transform" id="before-after" aria-labelledby="transform-title">
-      <div class="transform-scroller" id="transform-scroller">
-        <div class="transform-sticky" id="transform-sticky">
-          <div class="wrap transform-inner">
-            <div class="transform-head">
-              <p class="eyebrow eyebrow-light">Before and after</p>
-              <h2 id="transform-title">Same house. New roof and two dormers.</h2>
-              <p class="transform-lede">Keep scrolling and the worn roof gets replaced. This is an illustration of what a roof project can change, not a ZB Dream Homes job.</p>
-              <div class="compare-control">
-                <label for="compare-range">Drag to compare</label>
-                <input type="range" id="compare-range" min="0" max="100" value="0" aria-valuetext="Showing the before photo">
+    <section class="section process" id="how" aria-labelledby="how-title">
+      <div class="wrap process-grid">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title">What happens after you reach out</h2>
+          <p class="section-lede">No pressure and no guesswork about the next step.</p>
+        </div>
+        <ol class="process-steps">
+          <li data-reveal style="--d:0">
+            <h3>Tell us what's going on</h3>
+            <p>Call, text, or answer a few quick questions below. Photos help but aren't required.</p>
+          </li>
+          <li data-reveal style="--d:1">
+            <h3>We get back to you</h3>
+            <p>To talk it through and set up a time to look at the roof.</p>
+          </li>
+          <li data-reveal style="--d:2">
+            <h3>Someone looks at the roof</h3>
+            <p>In person, or from your photos if that's enough to start. The things that set the price, like how many layers come off and the wood under the shingles, get checked up close.</p>
+          </li>
+          <li data-reveal style="--d:3">
+            <h3>You get a written estimate</h3>
+            <p>The scope, materials and price in writing before any work starts.</p>
+          </li>
+        </ol>
+        <p class="process-note" data-reveal>A satellite photo or a roof measurement isn't a quote. The price depends on things only a close look shows.</p>
+      </div>
+    </section>
+
+    <section class="estimate on-dark" id="estimate" aria-labelledby="estimate-title">
+      <div class="roofline" aria-hidden="true">
+        <svg class="roofline-back" viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice"><path d="M0 120 L0 52 L0 35 L28 21 L80 53 L80 100 L93 100 L93 46 L111 39 L111 25 L120 25 L120 35 L136 27 L179 46 L179 105 L198 105 L198 39 L227 22 L281 57 L281 102 L296 102 L296 61 L329 46 L329 32 L338 32 L338 42 L371 27 L446 61 L446 99 L447 99 L447 47 L479 28 L479 14 L488 14 L488 22 L521 6 L596 47 L596 94 L607 94 L607 70 L662 48 L717 70 L717 106 L739 106 L739 44 L766 33 L766 19 L775 19 L775 29 L802 18 L866 44 L866 88 L876 88 L876 40 L916 21 L956 40 L956 93 L974 93 L974 53 L1086 47 L1086 95 L1095 95 L1095 69 L1139 50 L1223 87 L1223 82 L1227 82 L1227 65 L1269 47 L1312 65 L1312 82 L1330 82 L1330 62 L1361 43 L1421 80 L1421 102 L1422 102 L1422 48 L1467 24 L1512 48 L1512 104 L1513 104 L1513 120 Z"/></svg>
+        <svg class="roofline-front" viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice"><path d="M0 120 L0 66 L0 49 L42 33 L120 67 L120 87 L137 87 L137 78 L153 72 L153 58 L162 58 L162 68 L175 62 L214 78 L214 86 L227 86 L227 73 L297 46 L367 73 L367 104 L374 104 L374 71 L390 65 L390 51 L399 51 L399 61 L412 56 L451 71 L451 88 L468 88 L468 53 L512 31 L556 53 L556 89 L577 89 L577 58 L648 25 L720 58 L720 102 L722 102 L722 77 L743 66 L743 52 L752 52 L752 61 L770 51 L818 77 L818 98 L828 98 L828 69 L892 41 L956 69 L956 108 L978 108 L978 65 L1049 29 L1121 65 L1121 93 L1135 93 L1135 53 L1152 45 L1152 31 L1161 31 L1161 40 L1174 34 L1214 53 L1214 88 L1224 88 L1224 48 L1267 22 L1347 66 L1347 108 L1349 108 L1349 67 L1404 37 L1459 67 L1459 98 L1477 98 L1477 120 Z"/></svg>
+      </div>
+      <div class="estimate-body">
+        <div class="wrap estimate-grid">
+          <div class="estimate-intro">
+            <p class="eyebrow">Estimate</p>
+            <h2 id="estimate-title">Start your estimate</h2>
+            <p class="section-lede">A few quick questions, about a minute. Rather talk? Call or text <a href="tel:+14135120879" data-track="call_click" data-where="estimate_intro">(413) 512-0879</a>.</p>
+          </div>
+
+          <div class="estimate-card" id="estimate-card">
+            <noscript><p class="flow-notice">This form needs JavaScript. Call or text <a href="tel:+14135120879">(413) 512-0879</a> to ask for an estimate.</p></noscript>
+            <div class="flow" id="flow" data-endpoint="">
+              <div class="flow-top">
+                <button type="button" class="flow-back" id="flow-back" hidden>Back</button>
+                <p class="flow-step" id="flow-step" aria-live="polite">Takes about a minute</p>
               </div>
+              <div class="flow-progress" aria-hidden="true"><span id="flow-progress-fill"></span></div>
+              <div class="flow-screen" id="flow-screen"></div>
+              <p class="flow-talk">
+                <span>Rather talk?</span>
+                <a class="talk-btn" href="tel:+14135120879" data-track="call_click" data-where="flow">Call</a>
+                <a class="talk-btn" href="sms:+14135120879" data-track="text_click" data-where="flow">Text</a>
+              </p>
             </div>
-            <div class="compare-wrap">
-            <figure class="compare" id="compare" style="--p:0">
-              <img class="compare-before" src="assets/img/roof-before.jpg" width="1600" height="1066" alt="Before: a Cape Cod house with a worn roof, curling and missing shingles, moss streaks and no dormers">
-              <div class="compare-after">
-                <img src="assets/img/roof-after.jpg" width="1600" height="1066" alt="After: the same house with a new charcoal shingle roof, new gutters and two new gable dormers">
-              </div>
-              <div class="compare-line" aria-hidden="true"><span></span></div>
-              <span class="compare-tag compare-tag-after" aria-hidden="true">After</span>
-              <span class="compare-tag compare-tag-before" aria-hidden="true">Before</span>
-            </figure>
-            <p class="compare-note">Illustration, not a ZB Dream Homes project.</p>
-            </div>
+          </div>
+
+          <div class="ready">
+            <h3>Good to have ready</h3>
+            <p class="ready-sub">None of it is required. It just makes the first conversation quicker.</p>
+            <ul>
+              <li><strong>Photos.</strong> Text a few to 413-512-0879. For a roof, a wide shot from the yard plus a close-up of any damage helps. Only take photos from the ground.</li>
+              <li><strong>Roof age.</strong> A rough guess is fine. So is "it was here when we bought the house."</li>
+              <li><strong>Timing.</strong> Whether something is leaking now or you're planning for next season.</li>
+              <li><strong>Budget.</strong> Only if you have a number in mind.</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -151,13 +197,13 @@
       <div class="wrap">
         <div class="roof-check">
           <figure class="roof-check-photo" data-reveal>
-            <img src="assets/img/roof-detail.jpg" width="1600" height="1066" loading="lazy" alt="Close-up of dark architectural shingles running up to a ridge, with a white gutter along the edge" data-parallax="0.04">
+            <img src="assets/img/roof-detail-800.jpg" srcset="assets/img/roof-detail-800.jpg 800w, assets/img/roof-detail-1200.jpg 1200w, assets/img/roof-detail.jpg 1600w" sizes="(min-width: 900px) 42vw, 100vw" width="1600" height="1066" loading="lazy" decoding="async" alt="Close-up of dark architectural shingles running up to a ridge, with a white gutter along the edge" data-parallax="0.04">
             <figcaption>Illustrative photo, not a ZB Dream Homes project</figcaption>
           </figure>
 
-          <div class="roof-check-panel" data-reveal style="--d:1">
-            <h3 id="signs-title">Signs your roof needs a look</h3>
-            <p class="roof-check-sub">Tap anything you've noticed. It goes into your estimate request so you don't have to type it twice.</p>
+          <div class="roof-check-panel on-dark" data-reveal style="--d:1">
+            <h2 id="signs-title">Signs your roof needs a look</h2>
+            <p class="roof-check-sub">Tap anything you've noticed. It goes into your estimate so you don't have to type it twice.</p>
             <div class="sign-list" role="group" aria-labelledby="signs-title">
               <button type="button" class="sign" aria-pressed="false">Missing or blown-off shingles</button>
               <button type="button" class="sign" aria-pressed="false">Curling or cracked shingles</button>
@@ -172,9 +218,39 @@
             </div>
             <div class="sign-result">
               <p class="sign-count" id="sign-count" aria-live="polite">Nothing checked yet.</p>
-              <button type="button" class="btn btn-primary" id="sign-add" disabled>Add to my estimate request</button>
+              <button type="button" class="btn btn-bright" id="sign-add" disabled>Add to my estimate</button>
             </div>
             <p class="roof-check-note">This list is a starting point, not a diagnosis.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="transform on-dark" id="before-after" aria-labelledby="transform-title">
+      <div class="transform-scroller" id="transform-scroller">
+        <div class="transform-sticky" id="transform-sticky">
+          <div class="wrap transform-inner">
+            <div class="transform-head">
+              <p class="eyebrow">Before and after</p>
+              <h2 id="transform-title">Same house. New roof.</h2>
+              <p class="transform-lede">Keep scrolling and a worn roof gets replaced. This is an illustration, not a ZB Dream Homes job. The dormers in it are part of the example. If you're thinking about one, ask and it can be talked through.</p>
+              <div class="compare-control">
+                <label for="compare-range">Drag to compare</label>
+                <input type="range" id="compare-range" min="0" max="100" value="0" aria-valuetext="Showing the before photo">
+              </div>
+            </div>
+            <div class="compare-wrap">
+              <figure class="compare" id="compare" style="--p:0">
+                <img class="compare-before" src="assets/img/roof-before-800.jpg" srcset="assets/img/roof-before-800.jpg 800w, assets/img/roof-before-1200.jpg 1200w, assets/img/roof-before.jpg 1600w" sizes="(min-width: 940px) 62vw, 100vw" width="1600" height="1066" loading="lazy" decoding="async" alt="Before: a Cape Cod house with a worn roof, curling and missing shingles, moss streaks and no dormers">
+                <div class="compare-after">
+                  <img src="assets/img/roof-after-800.jpg" srcset="assets/img/roof-after-800.jpg 800w, assets/img/roof-after-1200.jpg 1200w, assets/img/roof-after.jpg 1600w" sizes="(min-width: 940px) 62vw, 100vw" width="1600" height="1066" loading="lazy" decoding="async" alt="After: the same house with a new charcoal shingle roof, new gutters and two gable dormers">
+                </div>
+                <div class="compare-line" aria-hidden="true"><span></span></div>
+                <span class="compare-tag compare-tag-after" aria-hidden="true">After</span>
+                <span class="compare-tag compare-tag-before" aria-hidden="true">Before</span>
+              </figure>
+              <p class="compare-note">Illustration, not a ZB Dream Homes project.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -196,35 +272,35 @@
               <svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 8 H40 V40 H8 Z"/><path d="M8 15 H40 M8 22 H40 M8 29 H40 M8 36 H40"/></svg>
               <h3>Siding</h3>
               <p>New siding or replacing damaged sections. Worth asking about alongside a roof, or on its own when panels are cracked, loose or faded.</p>
-              <button class="service-link" type="button" data-project="Siding">Ask about siding</button>
+              <button class="service-link" type="button" data-start-estimate data-service="other" data-other="Siding" data-where="services_siding">Ask about siding</button>
             </li>
             <li class="service" data-reveal style="--d:1">
               <svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 22 H42 V40 H6 Z"/><path d="M24 22 V40 M18 30 H20 M28 30 H30"/><path d="M10 8 H38 V16 H10 Z"/></svg>
               <h3>Kitchens</h3>
               <p>Cabinets, counters, flooring and layout changes. Tell us what you'd keep and what has to go.</p>
-              <button class="service-link" type="button" data-project="Kitchen">Ask about kitchens</button>
+              <button class="service-link" type="button" data-start-estimate data-service="other" data-other="Kitchen" data-where="services_kitchen">Ask about kitchens</button>
             </li>
             <li class="service" data-reveal style="--d:2">
               <svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24 H42 V30 A10 10 0 0 1 32 40 H16 A10 10 0 0 1 6 30 Z"/><path d="M12 24 V10 A4 4 0 0 1 20 10"/><path d="M14 40 L12 44 M34 40 L36 44"/></svg>
               <h3>Bathrooms</h3>
               <p>Showers and tubs, tile, vanities and floors, in a small hall bath or the main bathroom.</p>
-              <button class="service-link" type="button" data-project="Bathroom">Ask about bathrooms</button>
+              <button class="service-link" type="button" data-start-estimate data-service="other" data-other="Bathroom" data-where="services_bathroom">Ask about bathrooms</button>
             </li>
             <li class="service" data-reveal style="--d:3">
               <svg class="service-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40 L28 20"/><path d="M26 10 A8 8 0 0 0 38 22 L34 18 L30 18 L30 14 Z"/><path d="M8 8 H20 V14 H8 Z M14 14 V22"/></svg>
               <h3>General remodeling</h3>
               <p>Projects that don't fit one box, like flooring, a room that needs finishing, or repairs around the house. If you're not sure it's a fit, ask.</p>
-              <button class="service-link" type="button" data-project="General remodeling">Ask about remodeling</button>
+              <button class="service-link" type="button" data-start-estimate data-service="other" data-other="General remodeling or repairs" data-where="services_general">Ask about remodeling</button>
             </li>
           </ul>
 
           <div class="services-photos">
             <figure class="photo photo-a" data-reveal>
-              <img src="assets/img/kitchen.jpg" width="1600" height="1066" loading="lazy" alt="Kitchen with white shaker cabinets, light counters and a window over the sink" data-parallax="0.05">
+              <img src="assets/img/kitchen-800.jpg" srcset="assets/img/kitchen-800.jpg 800w, assets/img/kitchen-1200.jpg 1200w" sizes="(min-width: 980px) 36vw, 90vw" width="1600" height="1066" loading="lazy" decoding="async" alt="Kitchen with white shaker cabinets, light counters and a window over the sink" data-parallax="0.05">
               <figcaption>Illustrative photo, not a ZB Dream Homes project</figcaption>
             </figure>
             <figure class="photo photo-b" data-reveal style="--d:1">
-              <img src="assets/img/bathroom.jpg" width="1600" height="1066" loading="lazy" alt="Bathroom with a glass walk-in shower, gray floor tile and a white vanity" data-parallax="0.05">
+              <img src="assets/img/bathroom-800.jpg" srcset="assets/img/bathroom-800.jpg 800w, assets/img/bathroom-1200.jpg 1200w" sizes="(min-width: 980px) 32vw, 80vw" width="1600" height="1066" loading="lazy" decoding="async" alt="Bathroom with a glass walk-in shower, gray floor tile and a white vanity" data-parallax="0.05">
               <figcaption>Illustrative photo, not a ZB Dream Homes project</figcaption>
             </figure>
           </div>
@@ -296,150 +372,6 @@
         </figure>
       </div>
     </section>
-
-    <section class="estimate" id="estimate" aria-labelledby="estimate-title">
-      <div class="roofline" aria-hidden="true">
-        <svg class="roofline-back" viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice"><path d="M0 120 L0 52 L0 35 L28 21 L80 53 L80 100 L93 100 L93 46 L111 39 L111 25 L120 25 L120 35 L136 27 L179 46 L179 105 L198 105 L198 39 L227 22 L281 57 L281 102 L296 102 L296 61 L329 46 L329 32 L338 32 L338 42 L371 27 L446 61 L446 99 L447 99 L447 47 L479 28 L479 14 L488 14 L488 22 L521 6 L596 47 L596 94 L607 94 L607 70 L662 48 L717 70 L717 106 L739 106 L739 44 L766 33 L766 19 L775 19 L775 29 L802 18 L866 44 L866 88 L876 88 L876 40 L916 21 L956 40 L956 93 L974 93 L974 53 L1086 47 L1086 95 L1095 95 L1095 69 L1139 50 L1223 87 L1223 82 L1227 82 L1227 65 L1269 47 L1312 65 L1312 82 L1330 82 L1330 62 L1361 43 L1421 80 L1421 102 L1422 102 L1422 48 L1467 24 L1512 48 L1512 104 L1513 104 L1513 120 Z"/></svg>
-        <svg class="roofline-front" viewBox="0 0 1440 120" preserveAspectRatio="xMidYMax slice"><path d="M0 120 L0 66 L0 49 L42 33 L120 67 L120 87 L137 87 L137 78 L153 72 L153 58 L162 58 L162 68 L175 62 L214 78 L214 86 L227 86 L227 73 L297 46 L367 73 L367 104 L374 104 L374 71 L390 65 L390 51 L399 51 L399 61 L412 56 L451 71 L451 88 L468 88 L468 53 L512 31 L556 53 L556 89 L577 89 L577 58 L648 25 L720 58 L720 102 L722 102 L722 77 L743 66 L743 52 L752 52 L752 61 L770 51 L818 77 L818 98 L828 98 L828 69 L892 41 L956 69 L956 108 L978 108 L978 65 L1049 29 L1121 65 L1121 93 L1135 93 L1135 53 L1152 45 L1152 31 L1161 31 L1161 40 L1174 34 L1214 53 L1214 88 L1224 88 L1224 48 L1267 22 L1347 66 L1347 108 L1349 108 L1349 67 L1404 37 L1459 67 L1459 98 L1477 98 L1477 120 Z"/></svg>
-      </div>
-      <div class="estimate-body">
-        <div class="wrap estimate-grid">
-          <div class="estimate-intro" data-reveal>
-            <p class="eyebrow eyebrow-light">Estimate request</p>
-            <h2 id="estimate-title">Tell us about the project</h2>
-            <p class="section-lede">Three short steps. Rather talk? Call or text <a href="tel:+14135120879">(413) 512-0879</a>.</p>
-
-            <div class="ready">
-              <h3>Good to have ready</h3>
-              <p class="ready-sub">None of it is required. It just makes the first conversation quicker.</p>
-              <ul>
-                <li><strong>Photos.</strong> Text a few to 413-512-0879. For a roof, a wide shot from the yard plus a close-up of any damage helps.</li>
-                <li><strong>Roof age.</strong> A rough guess is fine. So is "it was here when we bought the house."</li>
-                <li><strong>Timing.</strong> Whether something is leaking now or you're planning for next season.</li>
-                <li><strong>Budget.</strong> Only if you have a number in mind.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="estimate-card" data-reveal style="--d:1">
-            <noscript><p class="send-note">This form needs JavaScript. Call or text <a href="tel:+14135120879">(413) 512-0879</a> to ask for an estimate.</p></noscript>
-            <form id="estimate-form" class="estimate-form" novalidate>
-              <div class="form-progress" aria-hidden="true">
-                <span class="form-progress-fill"></span>
-              </div>
-              <p class="form-step-count" id="step-count" aria-live="polite">Step 1 of 3</p>
-
-              <fieldset class="form-step" data-step="1">
-                <legend>What kind of project?</legend>
-                <div class="tile-grid">
-                  <label class="tile tile-feature"><input type="radio" name="project" value="Roofing" required><span><strong>Roofing</strong><small>Replacement, repair, leaks</small></span></label>
-                  <label class="tile"><input type="radio" name="project" value="Siding"><span><strong>Siding</strong></span></label>
-                  <label class="tile"><input type="radio" name="project" value="Kitchen"><span><strong>Kitchen</strong></span></label>
-                  <label class="tile"><input type="radio" name="project" value="Bathroom"><span><strong>Bathroom</strong></span></label>
-                  <label class="tile"><input type="radio" name="project" value="General remodeling"><span><strong>General remodeling</strong></span></label>
-                  <label class="tile"><input type="radio" name="project" value="Not sure yet"><span><strong>Not sure yet</strong></span></label>
-                </div>
-                <p class="field-error" id="err-project" hidden>Pick the closest match. "Not sure yet" is fine.</p>
-
-                <div class="field roof-followup" id="roof-followup" hidden>
-                  <span class="field-label" id="roofwork-label">What kind of roof work?</span>
-                  <div class="segmented" role="radiogroup" aria-labelledby="roofwork-label">
-                    <label><input type="radio" name="roofwork" value="Repair"><span>Repair</span></label>
-                    <label><input type="radio" name="roofwork" value="Full replacement"><span>Replacement</span></label>
-                    <label><input type="radio" name="roofwork" value="Not sure" checked><span>Not sure</span></label>
-                  </div>
-                </div>
-
-                <div class="form-nav">
-                  <button type="button" class="btn btn-primary" data-next>Next</button>
-                </div>
-              </fieldset>
-
-              <fieldset class="form-step" data-step="2" hidden>
-                <legend>Where is it, and when?</legend>
-                <div class="field">
-                  <label for="town">Town and state</label>
-                  <input id="town" name="town" type="text" list="town-options" placeholder="Example: Ludlow, MA" autocomplete="address-level2" required aria-describedby="err-town">
-                  <datalist id="town-options">
-                    <option value="Chicopee, MA"></option><option value="Springfield, MA"></option><option value="Holyoke, MA"></option><option value="West Springfield, MA"></option><option value="Ludlow, MA"></option><option value="South Hadley, MA"></option><option value="Granby, MA"></option><option value="Wilbraham, MA"></option><option value="Agawam, MA"></option><option value="Westfield, MA"></option><option value="Longmeadow, MA"></option><option value="East Longmeadow, MA"></option><option value="Hampden, MA"></option><option value="Easthampton, MA"></option><option value="Northampton, MA"></option><option value="Hadley, MA"></option><option value="Amherst, MA"></option><option value="Belchertown, MA"></option><option value="Palmer, MA"></option><option value="Monson, MA"></option><option value="Southwick, MA"></option><option value="Ware, MA"></option>
-                  </datalist>
-                  <p class="field-error" id="err-town" hidden>Enter the town and state where the work is.</p>
-                </div>
-
-                <div class="field">
-                  <span class="field-label" id="timeframe-label">When do you want it done?</span>
-                  <div class="pill-group" role="radiogroup" aria-labelledby="timeframe-label">
-                    <label class="pill"><input type="radio" name="timeframe" value="As soon as possible" required><span>As soon as possible</span></label>
-                    <label class="pill"><input type="radio" name="timeframe" value="In the next 3 months"><span>In the next 3 months</span></label>
-                    <label class="pill"><input type="radio" name="timeframe" value="3 to 6 months out"><span>3 to 6 months out</span></label>
-                    <label class="pill"><input type="radio" name="timeframe" value="Just planning for now"><span>Just planning for now</span></label>
-                  </div>
-                  <p class="field-error" id="err-timeframe" hidden>Pick a rough timeframe.</p>
-                </div>
-
-                <div class="field">
-                  <label for="details">Project details <span class="optional">optional</span></label>
-                  <textarea id="details" name="details" rows="4" maxlength="1200" placeholder="What's going on, roughly how big the area is, anything you already know you want."></textarea>
-                </div>
-
-                <div class="form-nav">
-                  <button type="button" class="btn btn-quiet" data-back>Back</button>
-                  <button type="button" class="btn btn-primary" data-next>Next</button>
-                </div>
-              </fieldset>
-
-              <fieldset class="form-step" data-step="3" hidden>
-                <legend>How should we reach you?</legend>
-                <div class="field">
-                  <label for="name">Your name</label>
-                  <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="err-name">
-                  <p class="field-error" id="err-name" hidden>Enter your name.</p>
-                </div>
-
-                <div class="field">
-                  <span class="field-label" id="method-label">Best way to reach you</span>
-                  <div class="segmented" role="radiogroup" aria-labelledby="method-label">
-                    <label><input type="radio" name="method" value="Call" checked><span>Call</span></label>
-                    <label><input type="radio" name="method" value="Text"><span>Text</span></label>
-                    <label><input type="radio" name="method" value="Email"><span>Email</span></label>
-                  </div>
-                </div>
-
-                <div class="field">
-                  <label for="contact" id="contact-label">Phone number</label>
-                  <input id="contact" name="contact" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="err-contact">
-                  <p class="field-error" id="err-contact" hidden>Enter a phone number with area code.</p>
-                </div>
-
-                <p class="send-note" id="send-note">Next you'll see your request with the number to text or call. Nothing is sent from this page on its own.</p>
-
-                <div class="form-nav">
-                  <button type="button" class="btn btn-quiet" data-back>Back</button>
-                  <button type="submit" class="btn btn-primary" id="submit-btn">Review my request</button>
-                </div>
-              </fieldset>
-            </form>
-
-            <div class="confirm" id="confirm" hidden>
-              <svg class="confirm-mark" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="23" pathLength="1"/><path d="M16 17 H36 A3 3 0 0 1 39 20 V30 A3 3 0 0 1 36 33 H25 L19 38 V33 H16 A3 3 0 0 1 13 30 V20 A3 3 0 0 1 16 17 Z" pathLength="1"/></svg>
-              <p class="confirm-badge" id="confirm-badge">Ready to send</p>
-              <h3 id="confirm-title" tabindex="-1">Text or call this in to finish.</h3>
-              <p id="confirm-text">This page can't send requests on its own. Text these details to <a href="sms:+14135120879">(413) 512-0879</a> from your phone, or call and read them off.</p>
-              <dl class="confirm-summary" id="confirm-summary"></dl>
-              <div class="confirm-actions">
-                <button type="button" class="btn btn-primary" id="confirm-copy">Copy details</button>
-                <a class="btn btn-quiet" id="confirm-sms" href="sms:+14135120879">Open Messages</a>
-                <a class="btn btn-quiet" href="tel:+14135120879">Call (413) 512-0879</a>
-              </div>
-              <p class="copy-status" id="copy-status" aria-live="polite"></p>
-              <div class="confirm-links">
-                <button type="button" class="text-button" id="confirm-reset">Start over</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
@@ -450,8 +382,8 @@
       </div>
       <div>
         <p class="footer-label">Call or text</p>
-        <p><a class="footer-phone" href="tel:+14135120879">(413) 512-0879</a></p>
-        <p><a href="https://www.facebook.com/share/1Ji3XtTR6C/?mibextid=wwXIfr" rel="noopener" target="_blank">Facebook</a></p>
+        <p><a class="footer-phone" href="tel:+14135120879" data-track="call_click" data-where="footer">(413) 512-0879</a></p>
+        <p class="footer-links"><a href="https://www.facebook.com/share/1Ji3XtTR6C/?mibextid=wwXIfr" rel="noopener" target="_blank">Facebook</a><a href="privacy.html">Privacy</a></p>
       </div>
       <div class="footer-fine">
         <p>Photos on this page are illustrations, not completed ZB Dream Homes projects.</p>
@@ -461,17 +393,15 @@
   </footer>
 
   <nav class="mobile-bar" id="mobile-bar" aria-label="Quick contact">
-    <a href="tel:+14135120879">
+    <a href="tel:+14135120879" data-track="call_click" data-where="mobile_bar">
       <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
       Call
     </a>
-    <a href="sms:+14135120879">
+    <a href="sms:+14135120879" data-track="text_click" data-where="mobile_bar">
       <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H9l-5 4v-4H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z"/></svg>
       Text
     </a>
-    <a href="#estimate" class="mobile-bar-primary" data-project-link="Roofing">Roof estimate</a>
+    <a href="#estimate" class="mobile-bar-primary" data-start-estimate data-where="mobile_bar">Estimate</a>
   </nav>
-
-  <script src="app.js"></script>
 </body>
 </html>
